@@ -1,9 +1,22 @@
-# smart-class-remainder
-Smart attendance remainder app built using Glide.
-Features:
-1.Attendance tracking system
-2.Smart attendance warning alerts
-3.Remaider buttons for classes
-4.Conditional visibility logic.
+# Smart Class Reminder
+
+A student productivity app built using Glide.
+
+## Features
+- Attendance tracking system
+- Smart attendance warning alerts
+- Reminder buttons for classes
+- Conditional visibility logic
+- Progress-based attendance monitoring
+
+## Technologies Used
+- Glide Apps
+- Google Sheets
+
+## Project Demo
+This app helps students track attendance and receive alerts when attendance becomes low.
+
+## Author
+Shamana
 
 

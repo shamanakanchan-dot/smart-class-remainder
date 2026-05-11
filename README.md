@@ -10,6 +10,8 @@ A student productivity app built using Glide.
 - Progress-based attendance monitoring
 
 ## Technologies Used
+
+
 - Glide Apps
 - Google Sheets
 
@@ -18,5 +20,9 @@ This app helps students track attendance and receive alerts when attendance beco
 
 ## Author
 Shamana
+https://drive.google.com/file/d/1doYn1xH44RD7u8L8nu4iGw8XyG0Cmwpv/view?usp=sharing
+
+
+
 
 
